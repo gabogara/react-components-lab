@@ -1,3 +1,5 @@
+import WeatherForecast from "./components/WeatherForecast/WeatherForecast.jsx";
+
 const App = () => {
   const weatherForecasts = [
     {
@@ -40,7 +42,7 @@ const App = () => {
   return (
     <>
       <h1>Local Weather</h1>
-      <section>// Weather data here</section>
+      <section>Weather data here</section>
     </>
   );
 };
