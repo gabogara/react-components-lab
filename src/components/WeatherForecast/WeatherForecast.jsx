@@ -1,19 +1,14 @@
 import React from "react";
 import "./WeatherForecast.css";
+import WeatherIcon from "./WeatherIcon.jsx";
+import WeatherData from "./WeatherData.jsx";
 
 const WeatherForecast = ({ forecast }) => {
   return (
     <div className="weather">
       <h2>{forecast.day}</h2>
-      <img src={forecast.img} alt={forecast.imgAlt} />
-      <p>
-        <span>conditions: </span>
-        {forecast.conditions}
-      </p>
-      <p>
-        <span>time: </span>
-        {forecast.time}
-      </p>
+      <WeatherIcon img={forecast.img} imgAlt={forecast.imgAlt} />
+      <WeatherData conditions={forecast.conditions} time={forecast.time} />
     </div>
   );
 };
