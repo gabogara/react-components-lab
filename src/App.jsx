@@ -43,11 +43,9 @@ const App = () => {
     <>
       <h1>Local Weather</h1>
       <section>
-        <ul>
-          {weatherForecasts.map((forecast) => (
-            <WeatherForecast key={forecast.day} forecast={forecast} />
-          ))}
-        </ul>
+        {weatherForecasts.map((forecast) => (
+          <WeatherForecast key={forecast.day} forecast={forecast} />
+        ))}
       </section>
     </>
   );

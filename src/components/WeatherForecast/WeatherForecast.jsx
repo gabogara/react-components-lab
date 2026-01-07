@@ -1,16 +1,18 @@
 import React from "react";
 import "./WeatherForecast.css";
 
-const WeatherForecast = () => {
+const WeatherForecast = ({ forecast }) => {
   return (
     <div className="weather">
-      <h2>Day of the Week</h2>
-      <img src="" alt="" />
+      <h2>{forecast.day}</h2>
+      <img src={forecast.img} alt={forecast.imgAlt} />
       <p>
-        <span>conditions: </span>current weather conditions
+        <span>conditions: </span>
+        {forecast.conditions}
       </p>
       <p>
-        <span>time: </span>time of day
+        <span>time: </span>
+        {forecast.time}
       </p>
     </div>
   );
